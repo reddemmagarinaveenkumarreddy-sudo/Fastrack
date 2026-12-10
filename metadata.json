@@ -1,0 +1,6 @@
+{
+  "name": "AI CAR EXPERT",
+  "description": "Worldwide automobile encyclopedia, complete engine knowledge base, real-world cost breakdowns, side-by-side car comparisons, and AI automotive intelligence. Explore Cars. Understand Engines. Know the Cost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
